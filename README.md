@@ -20,6 +20,7 @@ CIRCUIT-FIELDS — repository foundation
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
 [![REUSE status](https://api.reuse.software/badge/github.com/anulum/circuit-fields)](https://api.reuse.software/info/github.com/anulum/circuit-fields)
 [![OpenSSF Best Practices](https://www.bestpractices.dev/projects/17580/badge)](https://www.bestpractices.dev/projects/17580)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24988893.svg)](https://doi.org/10.5281/zenodo.24988893)
 
 Circuit Fields is being built as the conditional specialist repository for 3D full-wave electromagnetic extraction (`openEMS`) and finite-element electro-thermal and thermo-mechanical analysis (`Elmer`) across on-chip passives, high-speed interconnects, carrier boards and 3D chiplet stacks — operating completely deterministically without requiring AI. This checkout contains repository validation tooling and documentation only. Full foundation qualification is in progress. There is no installed electromagnetic solver adapter, finite-element thermal runner, S-parameter validator or qualified record schema.
 
@@ -83,7 +84,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
-- a hosted service, released package or DOI;
+- a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
 ## Licence
