@@ -23,10 +23,12 @@ Foundation qualification is in progress.
 ## Future domain inputs
 
 **Supplied data, with no authority.** The following inputs are treated strictly as supplied data:
+
 - 3D stackups, GDSII/package geometries and material tensors;
 - block power-density maps and port definitions.
 
 They grant no authority to:
+
 - substitute a neural surrogate for deterministic solver sign-off;
 - link `GPL`/`LGPL` solver libraries in-process;
 - waive S-parameter passivity or mesh-convergence failures.

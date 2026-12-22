@@ -17,6 +17,7 @@ High-speed links, RF inductors, thermo-optic phase shifters and 3D chiplet stack
 ## Decision
 
 **What Circuit Fields owns:**
+
 - field study;
 - field result;
 
@@ -38,5 +39,6 @@ High-speed links, RF inductors, thermo-optic phase shifters and 3D chiplet stack
 **What it cannot qualify:** unimplemented schemas, solvers, hardware or sign-off verdicts.
 
 **Architectural consequences:**
+
 - Circuit Fields encapsulates `openEMS` and `Elmer` behind separate-process boundaries and supplies verified S-parameter and thermal records across domains;
 - neural surrogates can accelerate exploration without ever entering sign-off.

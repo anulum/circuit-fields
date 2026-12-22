@@ -31,6 +31,7 @@ Circuit Fields is part of the **SC Neuromorphic Computing Systems** group (SC-NE
 </p>
 
 **What does not exist yet:**
+
 - an electromagnetic or finite-element thermal solver adapter;
 - a registered runtime record schema;
 - a qualified touchstone S-parameter or 3D thermal impedance model.
@@ -57,6 +58,7 @@ Circuit Fields is part of the **SC Neuromorphic Computing Systems** group (SC-NE
 **Capability registration and handoffs:** Registers under the specialist tool-profile manifest with Circuit Core and supplies S-parameter, crosstalk and 3D thermal models to Circuit Analog, Circuit Photonics, Circuit Physical, Circuit Assembly and Circuit Acceptance.
 
 **Explicit non-claims and operating boundaries:**
+
 - Every electromagnetic and thermal study completes deterministically without machine learning.
 - Neural operator surrogates (`neuraloperator`, `physicsnemo` Fourier neural operators) are exploratory screening proposals only and never substitute for deterministic `openEMS` and `Elmer` sign-off.
 - `openEMS` (`GPL-3.0`) and `Elmer` (`GPL-2.0` with `LGPL-2.1` libraries) execute strictly as separate processes over file boundaries.
@@ -64,6 +66,7 @@ Circuit Fields is part of the **SC Neuromorphic Computing Systems** group (SC-NE
 ## Current tooling
 
 Repository controls inspect:
+
 - metadata and source attribution;
 - workflows and dependency alignment;
 - native documentation and repository inventory;
@@ -84,6 +87,7 @@ Every future domain artefact will carry the platform's common provenance envelop
 Read [Architecture](ARCHITECTURE.md), [support](SUPPORT.md), [security reporting](SECURITY.md) and [citation metadata](CITATION.cff).
 
 **Not claimed:**
+
 - a hosted service or released package;
 - a performed simulation, hardware measurement or sign-off verdict.
 
@@ -117,6 +121,7 @@ Source is licensed under [AGPL-3.0-or-later](LICENSE). A commercial licence is a
 </p>
 
 ## Text and data mining reservation
+
 The rightsholder, Miroslav Šotek (ANULUM), expressly reserves the use of the
 works in this repository for text and data mining, including the collection of
 this content for, and its use in, training, fine-tuning or evaluating machine
