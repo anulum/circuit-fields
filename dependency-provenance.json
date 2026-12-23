@@ -3252,8 +3252,8 @@
     {
       "active_dependencies": [],
       "active_extras": [],
-      "installed_metadata_path": "rumdl-0.4.3.dist-info/METADATA",
-      "installed_metadata_sha256": "e62e1383f5b105a214625c296bc866154cb7ea7823e12f571a275a2b0d0aacfd",
+      "installed_metadata_path": "rumdl-0.4.4.dist-info/METADATA",
+      "installed_metadata_sha256": "8ee27daeb252802f165e0957045a325b7ed4a35855e6d766b7a883f91cfe83bd",
       "licence_classifiers": [
         "License :: OSI Approved :: MIT License"
       ],
@@ -3265,14 +3265,14 @@
       "requires_python": ">=3.9",
       "role": "direct",
       "source_artifact": {
-        "bytes": 10426552,
-        "filename": "rumdl-0.4.3-py3-none-manylinux_2_28_x86_64.whl",
+        "bytes": 10937366,
+        "filename": "rumdl-0.4.4-py3-none-manylinux_2_28_x86_64.whl",
         "kind": "bdist_wheel",
-        "sha256": "7360c0bc8b23ff0a20441c4aff90f72c54292ce7cad11cddd64f123b3fde80a7",
-        "url": "https://files.pythonhosted.org/packages/8e/24/3a595b4ccc2f02e4da5d23ae86b4cc1329fde747c268b2934f57c39327ac/rumdl-0.4.3-py3-none-manylinux_2_28_x86_64.whl"
+        "sha256": "b5459b4d1bfafd57178bd1d2d2c9b839b13c0d5d4fb199d83008e137539105fd",
+        "url": "https://files.pythonhosted.org/packages/b5/6f/a69e2dfad92eb285ef4816268a8e196a537a07936ef0764c8d1d34bef2de/rumdl-0.4.4-py3-none-manylinux_2_28_x86_64.whl"
       },
-      "source_metadata_observation_sha256": "92d03ad1cfb2fd20149eed29943ab6fe50804e7d3cb7c69ca8810ba9f75cb1a5",
-      "version": "0.4.3"
+      "source_metadata_observation_sha256": "c74c8686e67064b325ee513befba28b54c5231f4aaee593f328d2df389d5ad54",
+      "version": "0.4.4"
     },
     {
       "active_dependencies": [],
@@ -3972,8 +3972,8 @@
       "Makefile": "31b8a83f4aacce7445048adcac4775b7479e4de8ae5f1f806267d4e929291b6e",
       "native-tool-provenance.json": "3cb5c53e4cacfb9062be54a7f621ce706925e1cd1b703f6ea017b0f6cfffd611",
       "pyproject.toml": "bcf85327e65c6c062d75aa473d1b60c9638120cf7dd83fefed87e8aa5338111a",
-      "requirements-dev.in": "92533228808cf6fbb9a788646ace3d41ef059cc6a4deee4e649be4fb1fb8a3aa",
-      "requirements-dev.txt": "85a118fffbb2646cfcc6f1360b5f71497bfe6c504a09f9372fce70358d25e32f",
+      "requirements-dev.in": "c8b42e2f2be7e6ce574d012269c1f863bb5db50a1b6420f0140e8d5c8890e218",
+      "requirements-dev.txt": "1c4cc695d823fca16220673411254350a3c90cfd36b40cdd86fc92111d3e4cba",
       "requirements-rejection.in": "cf95c3dd77956f75b3d18ae7ba0ca6e9ded862a1aca77e0eb83c7ff1d31e6332",
       "requirements-rejection.txt": "b7f8a4e5fbf2a78bb0fb53c6a9a7546a8050f03fabec073d0a2251a062703f6e",
       "workflow-provenance.json": "7e836ceb49a7acd549affbf3c580028f19d083774954af7277911afc58dc5c4e"
@@ -4084,7 +4084,7 @@
       "execnet-2.1.2.dist-info/METADATA": "7343015d62b2eaa1841ec06a7c7c132aeb482921f73ab6e0fd18331495684c61",
       "ast_serialize-0.13.1.dist-info/METADATA": "f6005532f49c7c552572bfab83625c00b7d6fb886067d416da0601c28111acf7",
       "conventional_pre_commit-4.5.0.dist-info/METADATA": "c1ba7eb8671e5b066f9c78bb9bd0b7eb2c35cb849742c5224fcd8643f5d1540b",
-      "rumdl-0.4.3.dist-info/METADATA": "e62e1383f5b105a214625c296bc866154cb7ea7823e12f571a275a2b0d0aacfd",
+      "rumdl-0.4.4.dist-info/METADATA": "8ee27daeb252802f165e0957045a325b7ed4a35855e6d766b7a883f91cfe83bd",
       "taplo-0.9.3.dist-info/METADATA": "c9b24626dab9e640b4139466db2314e2c57cccd488cc782de0b94eba47ad61c0",
       "typos-1.53.0.dist-info/METADATA": "59bb507b2071bc2882ebc4ffcd51963831348fed2f8968835b8395e4a4f37eef",
       "yamllint-1.38.0.dist-info/METADATA": "f13f5614251abcf75c30beb59c5104ae137b50acc026f8e59ccbd3550ace7a9e",
