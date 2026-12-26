@@ -22,7 +22,7 @@ REPOSITORY_NAME = "CIRCUIT-FIELDS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-fields"
-LOCK_SHA256 = "7b638995f476f0dcf8277248823da7a0a08f9d9f043e5df728943de973bd0e7b"
+LOCK_SHA256 = "3fafd08c0385ea872706d34e342bc50fd9b8359e319f92abe17d36d7b5024384"
 MAX_INPUT_BYTES = 1_048_576
 #: The two record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
