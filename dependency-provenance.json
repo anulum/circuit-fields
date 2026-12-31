@@ -2,10 +2,10 @@
   "format": "circuit-fields.development-dependency-provenance.v1",
   "graph_validation": {
     "all_active_constraints_satisfied": true,
-    "direct_count": 34,
-    "installed_count": 116,
-    "method": "Own current installed METADATA: independent packaging requirement/marker evaluation, fixed-point active-extra closure and all edge/version checks from the 34 direct inputs.",
-    "reachable_count": 116
+    "direct_count": 36,
+    "installed_count": 118,
+    "method": "Own current installed METADATA: independent packaging requirement/marker evaluation, fixed-point active-extra closure and all edge/version checks from the 36 direct inputs.",
+    "reachable_count": 118
   },
   "packages": [
     {
@@ -898,6 +898,67 @@
       },
       "source_metadata_observation_sha256": "aa2288b425f7db0f5929acd58c64496c7bf9405b95be03987f3fc4190a90225e",
       "version": "3.21"
+    },
+    {
+      "active_dependencies": [
+        {
+          "requirement": "sortedcontainers>=2.1.0,<3.0.0",
+          "selected_name": "sortedcontainers",
+          "selected_version": "2.4.0"
+        }
+      ],
+      "active_extras": [],
+      "installed_metadata_path": "hypothesis-6.179.0.dist-info/METADATA",
+      "installed_metadata_sha256": "04f1a241b09a5dca2948b64892c42f600fd8eb0f587b707eac381f7bab74a6c6",
+      "licence_classifiers": [],
+      "licence_expression": "MPL-2.0",
+      "licence_label": null,
+      "name": "hypothesis",
+      "purpose": "Required by the selected active development graph.",
+      "requires_dist": [
+        "sortedcontainers>=2.1.0,<3.0.0",
+        "hypothesis[cli,codemods,crosshair,dateutil,django,dpcontracts,fuzz,ghostwriter,lark,numpy,pandas,pytest,pytz,redis,watchdog,zoneinfo] ; extra == 'all'",
+        "click>=7.0 ; extra == 'cli'",
+        "black>=20.8b0 ; extra == 'cli'",
+        "rich>=9.0.0 ; extra == 'cli'",
+        "libcst>=0.3.16 ; extra == 'codemods'",
+        "hypothesis-crosshair>=0.0.33 ; extra == 'crosshair'",
+        "crosshair-tool>=0.0.116 ; extra == 'crosshair'",
+        "python-dateutil>=1.4 ; extra == 'dateutil'",
+        "django>=5.2 ; extra == 'django'",
+        "hypothesis[zoneinfo] ; extra == 'django'",
+        "dpcontracts>=0.4 ; extra == 'dpcontracts'",
+        "black>=23.3.0 ; extra == 'fuzz'",
+        "click>=7.0 ; extra == 'fuzz'",
+        "hypercorn>=0.14.0 ; extra == 'fuzz'",
+        "libcst>=1.0.0 ; extra == 'fuzz'",
+        "psutil>=3.0.0 ; extra == 'fuzz'",
+        "pytest>=7.0.0 ; extra == 'fuzz'",
+        "rich>=9.0.0 ; extra == 'fuzz'",
+        "starlette>=0.16.0 ; extra == 'fuzz'",
+        "trio>=0.22.1 ; extra == 'fuzz'",
+        "watchdog>=4.0.0 ; extra == 'fuzz'",
+        "black>=20.8b0 ; extra == 'ghostwriter'",
+        "lark>=0.10.1 ; extra == 'lark'",
+        "numpy>=1.23.2 ; extra == 'numpy'",
+        "pandas>=1.5 ; extra == 'pandas'",
+        "pytest>=4.6 ; extra == 'pytest'",
+        "pytz>=2014.1 ; extra == 'pytz'",
+        "redis>=3.0.0 ; extra == 'redis'",
+        "watchdog>=4.0.0 ; extra == 'watchdog'",
+        "tzdata>=2026.6 ; (sys_platform == 'emscripten' and extra == 'zoneinfo') or (sys_platform == 'win32' and extra == 'zoneinfo')"
+      ],
+      "requires_python": ">=3.11",
+      "role": "direct",
+      "source_artifact": {
+        "bytes": 1516719,
+        "filename": "hypothesis-6.179.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+        "kind": "bdist_wheel",
+        "sha256": "5cf10e01eb51aa63fa818cf8b7ac25f00d0c371bd48b07453b5201abdd353d12",
+        "url": "https://files.pythonhosted.org/packages/5c/3f/967133cb9effd3296e33fc82fd8de4bbe85f0d8b3cf4e39dd113e85e011c/hypothesis-6.179.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.whl"
+      },
+      "source_metadata_observation_sha256": "e9db59da6153b5bf017650e4a05ccd2ef356588537a7334aec26f8892885d711",
+      "version": "6.179.0"
     },
     {
       "active_dependencies": [],
@@ -3650,6 +3711,37 @@
     {
       "active_dependencies": [
         {
+          "requirement": "typing_extensions>=4.14.0",
+          "selected_name": "typing-extensions",
+          "selected_version": "4.16.0"
+        }
+      ],
+      "active_extras": [],
+      "installed_metadata_path": "typeguard-4.8.0.dist-info/METADATA",
+      "installed_metadata_sha256": "2e09088333d96caaa850a10fea3300ccedde63494a6261bb7abd4f7ff2cc00dd",
+      "licence_classifiers": [],
+      "licence_expression": "MIT",
+      "licence_label": null,
+      "name": "typeguard",
+      "purpose": "Required by the selected active development graph.",
+      "requires_dist": [
+        "typing_extensions>=4.14.0"
+      ],
+      "requires_python": ">=3.10",
+      "role": "direct",
+      "source_artifact": {
+        "bytes": 58999,
+        "filename": "typeguard-4.8.0-py3-none-any.whl",
+        "kind": "bdist_wheel",
+        "sha256": "a3303c48f35c0b53724ecff4135462c44f752500149b98b10a6ae20bfe0369a1",
+        "url": "https://files.pythonhosted.org/packages/7e/d0/f174c610cd2b4135a126c4060dbbf690cac5030217c89f37e7aeb97d7c1c/typeguard-4.8.0-py3-none-any.whl"
+      },
+      "source_metadata_observation_sha256": "f57e0e9fc21395ecd3cc1022bbd6b66ad7864ee08cd003dc6373994ddf96c95f",
+      "version": "4.8.0"
+    },
+    {
+      "active_dependencies": [
+        {
           "requirement": "referencing",
           "selected_name": "referencing",
           "selected_version": "0.37.0"
@@ -4135,9 +4227,9 @@
       ".pre-commit-config.yaml": "7ad34209525c8a25cb41b3f2aafddd21d75b41d71604e74dcdd88532b9972ad7",
       "Makefile": "1be8dcfc96fce7540ceb85ac42ecd4a3b99df984d6609081de7dc63c8263b936",
       "native-tool-provenance.json": "f80bd0c9f3eb06dc331162008d1b096d3daf62c7101c71a1cbedf4e1580cb983",
-      "pyproject.toml": "79accc4d6698b2036eed23bb9d6a984d3dc0890764b34aa60762034e6f036715",
-      "requirements-dev.in": "4706fae8230694adb477602d7483c42c66894414b1277d549d322f56b09a32b6",
-      "requirements-dev.txt": "32cae1496bc9ee9ec17ada2ad1ea92aa1332574f47aa01df1530d68bcd47d4fb",
+      "pyproject.toml": "4bff3171f7a1a2803681a11c5d1e5e612e088ad2ead7a1f0bd1d140b19c261d8",
+      "requirements-dev.in": "c65e7a0d7d31c3d65a5c321fb369f299c8b3923e1653628b14a3f4bdf49fb328",
+      "requirements-dev.txt": "ec256c66a7dc58941a4e960f1275f450046e486fd5004226ff9244dd05456585",
       "requirements-rejection.in": "ef7d31777e5074575f52595817b9bb5afde68a60fa22b6861fca8ad50067c658",
       "requirements-rejection.txt": "1a8d46f69a2a002ff5ffb6284a57182329429a90776413dc4c11775602ab615a",
       "workflow-provenance.json": "7e836ceb49a7acd549affbf3c580028f19d083774954af7277911afc58dc5c4e"
@@ -4258,7 +4350,9 @@
       "pydoclint-0.12.1.dist-info/METADATA": "3f096a580971518f9928912f85a5faa55ef27d1517ac278aaac57c4cf56fb903",
       "pytest_randomly-5.1.0.dist-info/METADATA": "6f0ad52577fce1e7f8b9e42f92c3026cf44cccd63b0e5a34f258d37455c51c41",
       "requirements_parser-0.13.1.dist-info/METADATA": "51553f613d28348a95d58fc840dc67f7f6d96e96ca17149994b4c4c905360487",
-      "vulture-2.16.dist-info/METADATA": "dc0c645b6db7a384662649ded3137758a1319e07756e24b92b2f70e5d314c755"
+      "vulture-2.16.dist-info/METADATA": "dc0c645b6db7a384662649ded3137758a1319e07756e24b92b2f70e5d314c755",
+      "hypothesis-6.179.0.dist-info/METADATA": "04f1a241b09a5dca2948b64892c42f600fd8eb0f587b707eac381f7bab74a6c6",
+      "typeguard-4.8.0.dist-info/METADATA": "2e09088333d96caaa850a10fea3300ccedde63494a6261bb7abd4f7ff2cc00dd"
     }
   },
   "source_observation": "Official source-artifact identities retained from the selected graph; every artifact hash occurs in the actual development lock."
