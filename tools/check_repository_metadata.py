@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
 # Commercial license available
-# © Concepts 1996–2026 Miroslav Šotek. All rights reserved.
-# © Code 2020–2026 Miroslav Šotek. All rights reserved.
+# © Concepts 1996–2027 Miroslav Šotek. All rights reserved.
+# © Code 2020–2027 Miroslav Šotek. All rights reserved.
 # ORCID: 0009-0009-3560-0851
 # Contact: www.anulum.li | protoscience@anulum.li
 # CIRCUIT-FIELDS — local repository metadata validation
@@ -22,7 +22,7 @@ REPOSITORY_NAME = "CIRCUIT-FIELDS"
 LIFECYCLE = "public_repository"
 #: The canonical public remote: the lower-case repository name under the owner account.
 PUBLIC_REMOTE = "https://github.com/anulum/circuit-fields"
-LOCK_SHA256 = "a1cc6648008c8f71e4f614ba8745d598e4412f6ac99b1ef372b5d8bef98be0ce"
+LOCK_SHA256 = "6b3305be15b981ac7a1a4da0ebfa44d3d582bc51b18a00672696484b9139ee8e"
 MAX_INPUT_BYTES = 1_048_576
 #: The two record schemas this repository plans to own and byte-host, in contract order.
 PLANNED_OWNED_SCHEMA_IDS = (
